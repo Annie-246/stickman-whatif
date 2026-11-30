@@ -1,0 +1,171 @@
+# Kịch bản gốc của user, chỉ tách câu + viết số thành chữ + gán vai.
+# N dẫn chuyện · H nhân vật chính · F bạn mũ vàng · C HLV mũ xanh · O võ sĩ đối thủ · S nhà khoa học · R phóng viên · M người bí ẩn
+# HỒI 1 · HOOK
+N | Một con ruồi bay ngang qua.
+N | Bạn chẳng cần suy nghĩ, giơ tay...
+N | tóm gọn.
+[pause 3.5]
+N | Bạn của bạn lỡ tay làm đổ ly cà phê.
+N | Ly còn chưa kịp chạm đất...
+N | thì tay bạn đã hứng sẵn bên dưới.
+[pause 3.5]
+F | Làm sao... làm sao bạn làm được như vậy?
+[pause 2.0]
+N | Một người bình thường mất khoảng một phần tư giây để phản xạ.
+N | Còn bạn?
+N | Chỉ tốn vỏn vẹn hai phần trăm giây.
+N | Vậy, điều gì sẽ xảy ra nếu phản xạ của bạn nhanh hơn gấp mười lần?
+[pause 2.5]
+# HỒI 2 · CƠ CHẾ
+N | Cơ chế cực kỳ đơn giản.
+N | Mắt quan sát, não xử lý, cơ bắp hành động.
+N | Não bạn nhanh hơn mười lần.
+N | Nhưng cơ bắp thì không.
+N | Bạn không di chuyển nhanh hơn, bạn chỉ xuất phát sớm hơn mà thôi.
+[pause 1.5]
+N | Thử với bài kiểm tra rơi thước kẻ.
+N | Người bình thường để thước trượt ba mươi xen ti mét mới chụp kịp.
+N | Còn bạn?
+N | Chỉ mất ba mi li mét.
+[pause 0.8]
+S | Vượt xa giới hạn của con người!
+[pause 5.0]
+# HỒI 3 · THẾ GIỚI QUAY CHẬM
+N | Lúc này, trong mắt bạn, cả thế giới như quay chậm.
+N | Một chậu hoa đang rơi...
+[pause 3.5]
+N | bạn bắt gọn trong tích tắc.
+[pause 3.0]
+N | Điện thoại vừa trượt khỏi túi, bạn giơ tay tóm kịp ngay.
+N | Ai đó ném bóng vào đầu.
+N | Bạn đỡ nhẹ như không.
+[pause 6.0]
+N | Thấy một chiếc xe vượt đèn đỏ lao tới,
+N | mọi người xung quanh đứng hình,
+N | còn bạn đã nhanh chân lùi lại một bước an toàn.
+[pause 4.5]
+# HỒI 4 · GAME
+N | Tưởng tượng lúc bạn chơi game online.
+N | Khi đối thủ vừa nhìn thấy bạn trên màn hình,
+N | bạn đã ngắm,
+N | bắn,
+N | và di chuyển xong xuôi.
+[pause 2.5]
+N | Thắng liên tiếp ba mươi trận khiến mọi người đều nghĩ bạn dùng hack!
+[pause 3.5]
+# HỒI 5 · THỂ THAO
+N | Nhưng đỉnh điểm phải là khi bước vào thể thao.
+N | Mở màn với bóng bàn, một cú đập xé gió qua lưới chỉ mất một phần năm giây.
+N | Người thường phải đoán hướng, còn bạn thì không.
+N | Bạn nhìn bóng vừa rời mặt vợt là tay đã chờ sẵn ở đó.
+[pause 5.5]
+N | Thắng hai mốt không khiến ai nấy đều ngơ ngác.
+C | Thằng cu này là ai vậy?
+[pause 2.5]
+N | Sang đến môn bóng chày.
+N | Cú ném siêu tốc một trăm sáu mươi ki lô mét một giờ lao đến chỉ trong bốn phần mười giây.
+N | Cầu thủ chuyên nghiệp phải đoán hướng từ khi bóng mới đi nửa đường.
+N | Bạn thì thong thả quan sát trọn vẹn quỹ đạo...
+[pause 1.5]
+N | rồi tung cú vụt đè bẹp đối thủ.
+[pause 5.0]
+N | Lên sàn đấu quyền Anh.
+N | Bạn đọc vị từng cú đấm lao đến,
+[pause 2.0]
+N | khiến không ai có thể chạm nổi vào người bạn.
+[pause 6.0]
+N | Đối thủ đành thốt lên.
+O | Được rồi, tôi chịu thua!
+[pause 6.0]
+N | Thế nhưng, môn thể thao thực sự đổi đời bạn lại là bóng đá.
+N | Một cú sút phạt đền xé lưới trong chưa đầy nửa giây.
+N | Thủ môn thường phải đánh liều đổ người trước.
+N | Bạn thì bình tĩnh quan sát quả bóng...
+[pause 1.5]
+N | rồi mới lao đi.
+[pause 1.5]
+N | Trừ những cú sút quá hiểm hóc vào góc chết,
+N | còn lại bạn cản phá sạch.
+[pause 1.0]
+N | Đẩy thành công chín trên mười quả.
+N | Dọn đồ đạc thôi, bạn được gọi thẳng lên tuyển quốc gia!
+[pause 1.5]
+N | Mười một trận liên tiếp không để thủng lưới bàn nào,
+N | cổ động viên tung hô bạn là Bức tường thép.
+[pause 1.5]
+# HỒI 6 · KIỂM TRA & LUẬT
+N | Chẳng ai phản xạ nhanh đến thế nếu không gian lận, nên họ đưa bạn đi kiểm tra.
+S | Không chất kích thích, không mẹo ranh ma.
+S | Đơn giản là não anh ta quá nhanh.
+[pause 1.0]
+N | Họ thậm chí đưa bạn thử sức ở giải chạy một trăm mét.
+[pause 2.0]
+N | Bạn lao đi trước khi bất kỳ ai kịp nhúc nhích.
+N | Phạm quy, bị loại ngay lập tức!
+N | Luật quy định rồi.
+N | Nếu phản xạ nhanh hơn một phần mười giây, trọng tài mặc định là bạn đoán chừng, chứ không thể nào phản xạ kịp.
+[pause 1.0]
+# HỒI 7 · CÁI GIÁ
+N | Và cái gì cũng có giá của nó.
+N | Thế giới trở nên chậm chạp đến phát chán, xem phim mà như xem slide ảnh.
+N | Đau đầu.
+N | Đói bụng liên tục.
+F | Lại thấy chán rồi đúng không?
+H | Mọi thứ... cứ rùa bò làm sao ấy.
+[pause 2.5]
+# HỒI 8 · CHUNG KẾT WORLD CUP
+N | Hai năm sau, bước vào trận chung kết World Cup.
+N | Một trăm hai mươi phút nghẹt thở trôi qua, tỷ số vẫn là không đều.
+N | Cả hai đội kéo nhau vào loạt sút luân lưu.
+[pause 1.0]
+N | Đẩy được quả thứ nhất,
+N | cản tiếp quả thứ hai,
+N | một quả găm thẳng góc chết, chịu bó tay,
+N | rồi lại cản phá thành công.
+[pause 1.0]
+N | Đến cú sút quyết định.
+N | Cản được quả này, đất nước bạn sẽ vô địch World Cup!
+[pause 2.5]
+N | Cầu thủ đối phương chạy đà.
+N | Và đúng khoảnh khắc đó, bạn nhìn thấy một điều mà không ai trên sân thấy.
+N | Sợi dây cáp treo máy quay truyền hình bị đứt.
+N | Ngay bên dưới là cậu bé nhặt bóng.
+[pause 1.5]
+N | Chỉ có nửa giây.
+[pause 1.5]
+N | Bạn là người duy nhất trên sân vận động có đủ thời gian để lựa chọn.
+[pause 1.5]
+N | Quả bóng...
+[pause 1.0]
+N | hay đứa trẻ?
+[pause 10.0]
+N | Phía sau bạn, quả bóng lăn tút vào lưới trống.
+N | Bạn vừa đánh mất cúp vô địch World Cup.
+N | Tám mươi nghìn khán giả lặng đi ngơ ngác.
+[pause 2.0]
+N | Rồi màn hình lớn chiếu lại toàn bộ khoảnh khắc ấy.
+N | Từng người, từng người một đứng dậy, tiếng pháo tay vang dội khắp khán đài.
+[pause 3.0]
+N | Bạn vừa chiến thắng một điều gì đó vĩ đại hơn thế nhiều.
+[pause 5.0]
+R | Anh ấy mất cúp vô địch, nhưng đã cứu sống một cuộc đời.
+R | Đêm nay, cả thế giới nghiêng mình trước chàng thủ môn đã chọn một đứa trẻ thay vì chiếc cúp.
+[pause 2.5]
+F | Thua một trận chung kết thì sao chứ?
+F | World Cup bốn năm mới có một lần, còn mạng sống đứa trẻ thì chỉ có một trên đời.
+[pause 2.0]
+# HỒI 9 · MỞ VÒNG
+N | Ba ngày sau, một chiếc xe màu đen sang trọng đỗ trước nhà bạn.
+[pause 2.5]
+M | Chúng tôi đã theo dõi anh.
+M | Anh có muốn thử phản xạ của mình với thứ gì đó... nhanh hơn quả bóng đá rất nhiều không?
+H | Nhanh hơn bóng đá sao? Là thứ gì cơ?
+M | Thôi, lên xe đi.
+N | Và với bộ não nhanh hơn mười lần, bạn đã có câu trả lời trước khi ông ta kịp nói hết câu.
+[pause 2.5]
+# HỒI 10 · CTA
+N | Vậy, điều gì sẽ xảy ra nếu bạn sở hữu bộ não nhanh hơn mười lần?
+N | Hãy cho biết môn thể thao bạn sẽ làm bá chủ dưới phần bình luận nhé.
+N | Và nếu bạn cũng sẵn sàng lao ra cứu đứa trẻ đó,
+N | hãy nhấn Like và Đăng ký kênh để đón xem những câu chuyện Điều gì sẽ xảy ra nếu tiếp theo!
+[pause 3.0]

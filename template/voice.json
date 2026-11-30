@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "language": "vi",
+ "speed": 1.08,
+ "elevenlabs": {
+  "voice_id": "",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.8
+ },
+ "omnivoice": {
+  "instruct": "male, middle-aged, low pitch",
+  "design_seed": 1,
+  "ref": "",
+  "ref_text": ""
+ }
+}
